@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/scoreazy-landing-page/static/css/main.c51dd7b7.css",
+    "main.js": "/scoreazy-landing-page/static/js/main.34a0163d.js",
+    "static/js/453.96453769.chunk.js": "/scoreazy-landing-page/static/js/453.96453769.chunk.js",
+    "index.html": "/scoreazy-landing-page/index.html",
+    "main.c51dd7b7.css.map": "/scoreazy-landing-page/static/css/main.c51dd7b7.css.map",
+    "main.34a0163d.js.map": "/scoreazy-landing-page/static/js/main.34a0163d.js.map",
+    "453.96453769.chunk.js.map": "/scoreazy-landing-page/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c51dd7b7.css",
+    "static/js/main.34a0163d.js"
+  ]
+}
